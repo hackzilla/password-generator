@@ -4,3 +4,6 @@ test:
 
 analyse:
 	php vendor/bin/phpstan analyse
+
+test-matrix:
+	sh scripts/test-php-matrix.sh
