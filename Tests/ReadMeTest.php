@@ -99,7 +99,6 @@ class ReadMeTest extends \PHPUnit\Framework\TestCase
     }
 
     /**
-     * @requires PHP 7
      *
      * @throws \Hackzilla\PasswordGenerator\Exception\FileNotFoundException
      */
