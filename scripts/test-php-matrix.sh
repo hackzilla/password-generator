@@ -20,7 +20,7 @@ for php_version do
 
                 cp -R /src/Exception /src/Generator /src/Model /src/RandomGenerator /src/Tests /app/
                 cp /src/composer.json /src/phpunit.xml.dist /src/phpstan.neon.dist /app/
-                curl -fsSL https://getcomposer.org/composer-stable.phar -o /tmp/composer.phar
+                curl --compressed -fsSL https://getcomposer.org/composer-stable.phar -o /tmp/composer.phar
 
                 if [ "$DEPENDENCIES" = lowest ]; then
                     php /tmp/composer.phar update --prefer-dist --prefer-lowest --prefer-stable --no-interaction --no-progress
